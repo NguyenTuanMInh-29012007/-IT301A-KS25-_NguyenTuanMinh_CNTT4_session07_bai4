@@ -11,9 +11,6 @@
 |5|Không|"Chúc tài xế giao hàng thuận lợi"|Lựa chọn không hợp lệ|
 
 ## 2. Luồng chương trình
-## 2. Luồng chương trình
-
-## 2. Luồng chương trình
 
 1. Khởi tạo lộ trình route = make_route() gồm các điểm dừng mẫu
 2. Lặp vô hạn (while True):
